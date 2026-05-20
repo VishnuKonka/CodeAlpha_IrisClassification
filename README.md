@@ -1,24 +1,19 @@
-#  Iris Flower Classification — Machine Learning Project
-
+# Iris Flower Classification — Machine Learning Project
 A complete end-to-end ML pipeline that classifies Iris flower species using four classical algorithms, rich visualisations, and a clean evaluation framework.
 
 ---
 
 ##  Results at a Glance
-
 | Model | Test Accuracy | 5-Fold CV |
 |---|---|---|
 | **SVM (RBF)**  | **96.67%** | 96.67% ± 2.11% |
 | Logistic Regression | 93.33% | 96.00% ± 3.89% |
 | KNN (k=5) | 93.33% | 96.00% ± 2.49% |
 | Random Forest | 90.00% | 96.00% ± 2.49% |
-
 >  **Best model: SVM with RBF kernel** — 96.67% test accuracy, misclassifying only 1 out of 30 test samples.
-
 ---
 
 ##  Dataset
-
 - **Source:** UCI Iris Dataset (also available as `iris_data.xlsx`)
 - **150 samples** — perfectly balanced (50 per class)
 - **4 features:** Sepal Length, Sepal Width, Petal Length, Petal Width (all in cm)
@@ -62,7 +57,7 @@ python iris_classification.py
 > The script auto-detects `iris_data.xlsx` (Excel) or falls back to `Iris.csv`.
 ---
  
-## 📁 Project Structure
+## Project Structure
 ```
 iris-classification/
 │
@@ -76,10 +71,9 @@ iris-classification/
     ├── eda_boxplot.png
     └── model_dashboard.png
 ```
-
 ---
 
-## 📦 Requirements
+## Requirements
 
 ```
 pandas
@@ -93,10 +87,9 @@ Install all at once:
 ```bash
 pip install pandas numpy scikit-learn matplotlib openpyxl
 ```
-
 ---
 
-## 🛠️ Pipeline Overview
+## Pipeline Overview
 
 ```
 Excel/CSV Input
@@ -119,10 +112,9 @@ Best Model Report (Classification Report)
      ▼
 3 Visualisation Charts Saved
 ```
-
 ---
 
-## 📄 License
+## License
 
 MIT License — free to use, modify, and distribute.
 
